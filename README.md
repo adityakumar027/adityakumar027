@@ -127,7 +127,8 @@
 </div>
 
 <div align="center">
-  <img height="170" src="https://codeforces-readme-stats.vercel.app/api/card?username=aditya_x1x&theme=github_dark" alt="Codeforces Stats"/>
+  <img height="290" src="https://codeforces-readme-stats.vercel.app/api/card?username=aditya_x1x&theme=github_dark" alt="Codeforces Stats"/>
+  <img height="290" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/leetcode-stats.svg" alt="LeetCode Stats"/>
 </div>
 
 <div align="center">
