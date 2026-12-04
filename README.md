@@ -141,5 +141,3 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=adityakumar027&background=0d1117&border=0052d4&ring=00c6ff&fire=00e5ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00c6ff&sideLabels=00c6ff&dates=8b98a5" alt="GitHub Streak"/>
 </div>
-
----
