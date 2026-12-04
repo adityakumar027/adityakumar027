@@ -36,7 +36,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/amazon.svg" alt="Amazon"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/google/4285F4" alt="Google"/></a>
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/google.svg" alt="Google"/></a>
 
 <br/>
 
