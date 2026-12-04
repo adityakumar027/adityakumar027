@@ -40,6 +40,30 @@
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/meta.svg" alt="Meta"/></a>
 
+<br/><br/>
+
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-openfeature.png" alt="OpenFeature"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kpt.png" alt="kpt"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-argo.png" alt="Argo"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kyverno.png" alt="Kyverno"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-jaeger.png" alt="Jaeger"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-openkruise.png" alt="OpenKruise"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kuadrant.png" alt="Kuadrant"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-krkn.png" alt="Krkn"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-apicurio.png" alt="Apicurio"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-vercel.png" alt="Vercel"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-hotosm.png" alt="HOT"/></a>
+
 <br/>
 
 [![PRs Opened](https://img.shields.io/badge/PRs%20Opened-46-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
