@@ -46,7 +46,7 @@
 
 <div align="center">
 
-[![SyncDrive Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=adityakumar027&repo=Sync-Drive&bg_color=0d1117&title_color=00c6ff&text_color=ffffff&icon_color=00e5ff&border_color=0052d4&show_owner=true)](https://github.com/adityakumar027/Sync-Drive)
+[![SyncDrive Repo Card](https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/repo-card.svg)](https://github.com/adityakumar027/Sync-Drive)
 
 [![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.3.0-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
 
