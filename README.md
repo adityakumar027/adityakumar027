@@ -75,11 +75,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/microsoft/00A4EF" alt="Microsoft"/></a>
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/microsoft.svg" alt="Microsoft"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/netflix/E50914" alt="Netflix"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/amazon/FF9900" alt="Amazon"/></a>
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/amazon.svg" alt="Amazon"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/google/4285F4" alt="Google"/></a>
 
@@ -122,8 +122,8 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adityakumar027&show_icons=true&bg_color=0d1117&title_color=00c6ff&text_color=ffffff&icon_color=00e5ff&border_color=0052d4" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakumar027&layout=compact&bg_color=0d1117&title_color=00c6ff&text_color=ffffff&border_color=0052d4" alt="Top Languages"/>
+  <img height="170" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/github-stats.svg" alt="GitHub Stats"/>
+  <img height="170" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/top-langs.svg" alt="Top Languages"/>
 </div>
 
 <div align="center">
