@@ -34,6 +34,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/netflix/E50914" alt="Netflix"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-nvidia.png" alt="NVIDIA"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/amazon.svg" alt="Amazon"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/google.svg" alt="Google"/></a>
@@ -63,6 +65,12 @@
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-vercel.png" alt="Vercel"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-hotosm.png" alt="HOT"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kubevela.png" alt="KubeVela"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-opentelemetry.png" alt="OpenTelemetry"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-oscal.png" alt="OSCAL Compass"/></a>
 
 <br/>
 
