@@ -66,11 +66,11 @@
 
 <br/>
 
-[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-78-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-87-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![In Review](https://img.shields.io/badge/In%20Review-31-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![Approved](https://img.shields.io/badge/Approved-8-00E5FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![Merged](https://img.shields.io/badge/Merged-29-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![In Review](https://img.shields.io/badge/In%20Review-37-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![Approved](https://img.shields.io/badge/Approved-9-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![Merged](https://img.shields.io/badge/Merged-30-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 
 </div>
 
