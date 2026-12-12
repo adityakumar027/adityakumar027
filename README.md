@@ -88,8 +88,6 @@
 [![Approved](https://img.shields.io/badge/Approved-10-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Merged](https://img.shields.io/badge/Merged-37-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 
-<sub>126 pull requests on the account, 60 merged. These badges count the 101 contributions to other projects; the other 25 are on my own repositories.</sub>
-
 </div>
 
 ---
