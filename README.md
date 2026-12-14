@@ -129,9 +129,9 @@
 
 <br/>
 
-| ⚡ 4-Thread Parallel Engine | 🔄 Differential In-Place Sync | ⏰ WorkManager Auto-Sync | 🛡️ Checksum & Collision Guard |
+| ⚡ 4-Thread Parallel Engine | 🔄 Differential In-Place Sync | ⏰ WorkManager Auto-Sync | 🛡️ Verify Backup & CSV Reports |
 | :---: | :---: | :---: | :---: |
-| Simultaneous multi-file transfers with real-time slot progress | In-place file revisioning on Google Drive without duplicate clutter | Battery-efficient periodic background sync with WiFi & charging rules | SHA-256 and byte-level diffing guaranteeing absolute data consistency |
+| Simultaneous multi-file transfers with real-time slot progress | In-place file revisioning on Google Drive without duplicate clutter | Battery-efficient periodic background sync with WiFi & charging rules | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
 
 <br/>
 
@@ -139,7 +139,7 @@
 
 [![SyncDrive Repo Card](https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/repo-card.svg)](https://github.com/adityakumar027/Sync-Drive)
 
-[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.3.0-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
+[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.4.0-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0052D4,50:00C6FF,100:00E5FF&height=120&section=footer)
 
