@@ -129,9 +129,9 @@
 
 <br/>
 
-| ⚡ 4-Thread Parallel Engine | 🔄 Differential In-Place Sync | ⏰ WorkManager Auto-Sync | 🛡️ Verify Backup & CSV Reports |
+| ⚡ 4-Thread Parallel Engine | 🔄 Fast Matching & Folder Handling | ⏰ WorkManager Auto-Sync | 🛡️ Verify Backup & CSV Reports |
 | :---: | :---: | :---: | :---: |
-| Simultaneous multi-file transfers with real-time slot progress | In-place file revisioning on Google Drive without duplicate clutter | One cancellable upload queue, periodic scheduling, unmetered-network option and visible run results | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
+| Simultaneous multi-file transfers with real-time slot progress | Original filename/size skip checks, with automatic matching across duplicate Drive folders; no moves or deletions | One cancellable upload queue, periodic scheduling, unmetered-network option and visible run results | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
 
 | ☁️ → 📱 Drive to Phone | ✅ Skip Matching Downloads |
 | :---: | :---: |
@@ -143,7 +143,7 @@
 
 [![SyncDrive Repo Card](https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/repo-card.svg)](https://github.com/adityakumar027/Sync-Drive)
 
-[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.6.0-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
+[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.6.1-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0052D4,50:00C6FF,100:00E5FF&height=120&section=footer)
 
