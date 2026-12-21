@@ -30,6 +30,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://avatars.githubusercontent.com/u/45158470?s=200&v=4" alt="Crossplane"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://avatars.githubusercontent.com/u/116728460?s=200&v=4" alt="Privateer"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/microsoft.svg" alt="Microsoft"/></a>
@@ -92,7 +94,7 @@
 
 [![PRs Opened](https://img.shields.io/badge/PRs%20Opened-130-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![In Review](https://img.shields.io/badge/In%20Review-52-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![In Review](https://img.shields.io/badge/In%20Review-51-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Approved](https://img.shields.io/badge/Approved-7-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Merged](https://img.shields.io/badge/Merged-46-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 
