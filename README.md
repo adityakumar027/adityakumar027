@@ -12,6 +12,7 @@
 ---
 
 ## 🌟 About Me
+- 🚀 **Merged open source PRs** in [NVIDIA](https://github.com/NVIDIA/cudaq-pulse/pull/733), [Microsoft](https://github.com/microsoft/PyRIT/pull/5046), [Azure](https://github.com/Azure/WALinuxAgent/pull/3737), [Google](https://github.com/google/adk-go/pull/3043), [Google Cloud](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) and [Amazon Web Services](https://github.com/aws/cdk-blocks/pull/1914), plus CNCF projects [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10537), [Argo CD](https://github.com/argoproj/argo-cd/pull/31363), [Backstage](https://github.com/backstage/backstage/pull/37112), [Crossplane](https://github.com/crossplane/function-sdk-go/pull/415), [Open Policy Agent](https://github.com/open-policy-agent/opa/pull/9751), [KubeVela](https://github.com/kubevela/kubevela/pull/7949) and [OpenFeature](https://github.com/open-feature/rust-sdk-contrib/pull/203).
 - 🌱 Passionate about **Software Development, AI, and Blockchain**  
 - 🛠️ Skilled in **Full-Stack Development & Modern Tech Stacks**  
 - 🔗 Exploring **Decentralized Apps & Smart Contracts**  
@@ -92,7 +93,7 @@
 
 <br/>
 
-[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-130-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-132-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![In Review](https://img.shields.io/badge/In%20Review-52-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Approved](https://img.shields.io/badge/Approved-7-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
