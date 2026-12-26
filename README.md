@@ -22,11 +22,75 @@
 
 ## 💡 Open Source Contributions
 
-[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-135-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+ 
+
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+
+ 
+
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+    
+ 
+
+ 
+
+[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-111-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![In Review](https://img.shields.io/badge/In%20Review-53-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![Approved](https://img.shields.io/badge/Approved-7-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![Merged](https://img.shields.io/badge/Merged-49-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![In Review](https://img.shields.io/badge/In%20Review-46-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![Approved](https://img.shields.io/badge/Approved-9-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![Merged](https://img.shields.io/badge/Merged-40-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 
  
 
@@ -65,13 +129,9 @@
 
  
 
-| ⚡ 4-Thread Parallel Engine | 🔄 Fast Matching & Folder Handling | ⏰ WorkManager Auto-Sync | 🛡️ Verify Backup & CSV Reports |
+| ⚡ 4-Thread Parallel Engine | 🔄 Differential In-Place Sync | ⏰ WorkManager Auto-Sync | 🛡️ Verify Backup & CSV Reports |
 | :---: | :---: | :---: | :---: |
-| Simultaneous multi-file transfers with real-time slot progress | Original filename/size skip checks, with automatic matching across duplicate Drive folders; no moves or deletions | One cancellable upload queue, periodic scheduling, unmetered-network option and visible run results | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
-
-| ☁️ → 📱 Drive to Phone | ✅ Skip Matching Downloads |
-| :---: | :---: |
-| Restore a chosen Drive folder into a selected phone location with subfolders preserved | Exact path, size and MD5 checks skip matching files; keep conflicts and resume tracked partials |
+| Simultaneous multi-file transfers with real-time slot progress | In-place file revisioning on Google Drive without duplicate clutter | Battery-efficient periodic background sync with WiFi & charging rules | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
 
  
 
@@ -79,7 +139,7 @@
 
 [![SyncDrive Repo Card](https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/repo-card.svg)](https://github.com/adityakumar027/Sync-Drive)
 
-[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.6.1-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
+[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.4.0-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0052D4,50:00C6FF,100:00E5FF&height=120&section=footer)
 
