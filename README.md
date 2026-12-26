@@ -185,13 +185,13 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/github-stats.svg" alt="GitHub Stats"/>
-  <img height="170" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/top-langs.svg" alt="Top Languages"/>
+  <img height="170" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/github-stats.svg?v=20261226" alt="GitHub Stats"/>
+  <img height="170" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/top-langs.svg?v=20261226" alt="Top Languages"/>
 </div>
 
 <div align="center">
   <img height="290" src="https://codeforces-readme-stats.vercel.app/api/card?username=aditya_x1x&theme=github_dark" alt="Codeforces Stats"/>
-  <img height="290" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/leetcode-stats.svg" alt="LeetCode Stats"/>
+  <img height="290" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/leetcode-stats.svg?v=20261226" alt="LeetCode Stats"/>
 </div>
 
 <div align="center">
