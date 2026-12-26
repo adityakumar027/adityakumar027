@@ -12,6 +12,7 @@
 ---
 
 ## 🌟 About Me
+- 🚀 **Merged open source PRs** in [NVIDIA](https://github.com/NVIDIA/cudaq-pulse/pull/733), [Microsoft](https://github.com/microsoft/PyRIT/pull/5046), [Azure](https://github.com/Azure/WALinuxAgent/pull/3737), [Google](https://github.com/google/adk-go/pull/3043), [Google Cloud](https://github.com/GoogleCloudPlatform/cloud-sql-nodejs-connector/pull/669) and [Amazon Web Services](https://github.com/aws/cdk-blocks/pull/1914), plus CNCF projects [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10537), [Argo CD](https://github.com/argoproj/argo-cd/pull/31363), [Backstage](https://github.com/backstage/backstage/pull/37112), [Crossplane](https://github.com/crossplane/function-sdk-go/pull/415), [Open Policy Agent](https://github.com/open-policy-agent/opa/pull/9751), [KubeVela](https://github.com/kubevela/kubevela/pull/7949) and [OpenFeature](https://github.com/open-feature/rust-sdk-contrib/pull/203).
 - 🌱 Passionate about **Software Development, AI, and Blockchain**  
 - 🛠️ Skilled in **Full-Stack Development & Modern Tech Stacks**  
 - 🔗 Exploring **Decentralized Apps & Smart Contracts**  
@@ -28,11 +29,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/cncf/3970e4" alt="CNCF"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://avatars.githubusercontent.com/u/45158470?s=200&v=4" alt="Crossplane"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://avatars.githubusercontent.com/u/116728460?s=200&v=4" alt="Privateer"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/microsoft.svg" alt="Microsoft"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://cdn.simpleicons.org/netflix/E50914" alt="Netflix"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-nvidia.png" alt="NVIDIA"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/amazon.svg" alt="Amazon"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -63,13 +70,33 @@
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-vercel.png" alt="Vercel"/></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-hotosm.png" alt="HOT"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kubevela.png" alt="KubeVela"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-grafana.png" alt="Grafana"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-opentelemetry.png" alt="OpenTelemetry"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-oscal.png" alt="OSCAL Compass"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-azure.png" alt="Azure"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-opa.png" alt="Open Policy Agent"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-knative.png" alt="Knative"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-adyen.png" alt="Adyen"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-cloudflare.png" alt="Cloudflare"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/adityakumar027/open-source-contributions"><img height="50" src="https://avatars.githubusercontent.com/u/3996398?v=4" alt="Sugar Labs"/></a>
 
 <br/>
 
 [![PRs Opened](https://img.shields.io/badge/PRs%20Opened-135-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![In Review](https://img.shields.io/badge/In%20Review-53-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![Approved](https://img.shields.io/badge/Approved-7-00E5FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![Approved](https://img.shields.io/badge/Approved-7-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Merged](https://img.shields.io/badge/Merged-49-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 
 </div>
@@ -109,9 +136,13 @@
 
 <br/>
 
-| ⚡ 4-Thread Parallel Engine | 🔄 Differential In-Place Sync | ⏰ WorkManager Auto-Sync | 🛡️ Checksum & Collision Guard |
+| ⚡ 4-Thread Parallel Engine | 🔄 Fast Matching & Folder Handling | ⏰ WorkManager Auto-Sync | 🛡️ Verify Backup & CSV Reports |
 | :---: | :---: | :---: | :---: |
-| Simultaneous multi-file transfers with real-time slot progress | In-place file revisioning on Google Drive without duplicate clutter | Battery-efficient periodic background sync with WiFi & charging rules | SHA-256 and byte-level diffing guaranteeing absolute data consistency |
+| Simultaneous multi-file transfers with real-time slot progress | Original filename/size skip checks, with automatic matching across duplicate Drive folders; no moves or deletions | One cancellable upload queue, periodic scheduling, unmetered-network option and visible run results | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
+
+| ☁️ → 📱 Drive to Phone | ✅ Skip Matching Downloads |
+| :---: | :---: |
+| Restore a chosen Drive folder into a selected phone location with subfolders preserved | Exact path, size and MD5 checks skip matching files; keep conflicts and resume tracked partials |
 
 <br/>
 
@@ -119,7 +150,7 @@
 
 [![SyncDrive Repo Card](https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/repo-card.svg)](https://github.com/adityakumar027/Sync-Drive)
 
-[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.3.0-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
+[![Download SyncDrive APK](https://img.shields.io/badge/%F0%9F%93%A5%20Download%20SyncDrive%20APK-v1.6.1-00E5FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adityakumar027/Sync-Drive/releases/latest)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0052D4,50:00C6FF,100:00E5FF&height=120&section=footer)
 
