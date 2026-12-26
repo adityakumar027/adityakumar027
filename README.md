@@ -22,6 +22,20 @@
 
 ## 💡 Open Source Contributions
 
+<p align="center">
+  <a href="https://github.com/NVIDIA"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-nvidia.png" height="38" alt="NVIDIA"></a>&nbsp;&nbsp;
+  <a href="https://github.com/microsoft"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/microsoft.svg" height="38" alt="Microsoft"></a>&nbsp;&nbsp;
+  <a href="https://github.com/google"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/google.svg" height="38" alt="Google"></a>&nbsp;&nbsp;
+  <a href="https://github.com/aws"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/amazon.svg" height="38" alt="AWS"></a>&nbsp;&nbsp;
+  <a href="https://github.com/Azure"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-azure.png" height="38" alt="Azure"></a>&nbsp;&nbsp;
+  <a href="https://github.com/grafana"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-grafana.png" height="38" alt="Grafana"></a>&nbsp;&nbsp;
+  <a href="https://github.com/cloudflare"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-cloudflare.png" height="38" alt="Cloudflare"></a>&nbsp;&nbsp;
+  <a href="https://github.com/Adyen"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-adyen.png" height="38" alt="Adyen"></a>&nbsp;&nbsp;
+  <a href="https://github.com/vercel"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-vercel.png" height="38" alt="Vercel"></a>&nbsp;&nbsp;
+  <a href="https://github.com/argoproj"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-argo.png" height="38" alt="Argo"></a>&nbsp;&nbsp;
+  <a href="https://github.com/kyverno"><img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kyverno.png" height="38" alt="Kyverno"></a>&nbsp;&nbsp;
+</p>
+
 [![PRs Opened](https://img.shields.io/badge/PRs%20Opened-135-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![In Review](https://img.shields.io/badge/In%20Review-53-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
