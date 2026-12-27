@@ -70,13 +70,14 @@
 
  
 
-| ⚡ 4-Thread Parallel Engine | 🔄 Fast Matching & Folder Handling | ⏰ WorkManager Auto-Sync | 🛡️ Verify Backup & CSV Reports |
-| :---: | :---: | :---: | :---: |
-| Simultaneous multi-file transfers with real-time slot progress | Original filename/size skip checks, with automatic matching across duplicate Drive folders; no moves or deletions | One cancellable upload queue, periodic scheduling, unmetered-network option and visible run results | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
-
-| ☁️ → 📱 Drive to Phone | ✅ Skip Matching Downloads |
-| :---: | :---: |
-| Restore a chosen Drive folder into a selected phone location with subfolders preserved | Exact path, size and MD5 checks skip matching files; keep conflicts and resume tracked partials |
+| Feature | What it does |
+| :--- | :--- |
+| ⚡ 4-Thread Parallel Engine | Simultaneous multi-file transfers with real-time slot progress |
+| 🔄 Fast Matching & Folder Handling | Original filename/size skip checks, with automatic matching across duplicate Drive folders; no moves or deletions |
+| ⏰ WorkManager Auto-Sync | One cancellable upload queue, periodic scheduling, unmetered-network option and visible run results |
+| 🛡️ Verify Backup & CSV Reports | Read-only path, filename, exact size and MD5 checks with per-file results and folder totals |
+| ☁️ → 📱 Drive to Phone | Restore a chosen Drive folder into a selected phone location with subfolders preserved |
+| ✅ Skip Matching Downloads | Exact path, size and MD5 checks skip matching files; keep conflicts and resume tracked partials |
 
  
 
