@@ -23,75 +23,9 @@
 
 ## 💡 Open Source Contributions
 
- 
-
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-
- 
-
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-    
- 
-
- 
+<p align="center">
+  <img src="https://github.com/spotify.png?size=120" alt="spotify" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/microsoft.svg" alt="microsoft" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/google.svg" alt="google" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/amazon.svg" alt="amazon" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/meta.svg" alt="meta" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-nvidia.png" alt="nvidia" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-grafana.png" alt="grafana" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-azure.png" alt="azure" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-argo.png" alt="argo" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kubevela.png" alt="kubevela" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kyverno.png" alt="kyverno" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-opa.png" alt="opa" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-knative.png" alt="knative" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-opentelemetry.png" alt="opentelemetry" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-openfeature.png" alt="openfeature" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-openkruise.png" alt="openkruise" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kuadrant.png" alt="kuadrant" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-jaeger.png" alt="jaeger" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-krkn.png" alt="krkn" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-kpt.png" alt="kpt" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-oscal.png" alt="oscal" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-hotosm.png" alt="hotosm" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-vercel.png" alt="vercel" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-apicurio.png" alt="apicurio" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-adyen.png" alt="adyen" height="56" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/org-cloudflare.png" alt="cloudflare" height="56" /> <img src="https://github.com/sugarlabs.png?size=120" alt="sugarlabs" height="56" />
+</p>
 
 [![PRs Opened](https://img.shields.io/badge/PRs%20Opened-137-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
@@ -182,18 +116,7 @@
 
 ---
 
-## 📊 GitHub Analytics
 
- 
- 
- 
- 
-
- 
- 
- 
- 
-
- 
- 
- 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/github-stats.svg" alt="GitHub stats" height="170" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/top-langs.svg" alt="Most used languages" height="170" /> <img src="https://codeforces-readme-stats.vercel.app/api/card?username=aditya_x1x&theme=dark" alt="Codeforces" height="230" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/leetcode-stats.svg" alt="LeetCode" height="290" />
+</p>
