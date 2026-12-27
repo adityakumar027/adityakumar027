@@ -117,6 +117,8 @@
 ---
 
 
+## 📊 GitHub Analytics
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/github-stats.svg" alt="GitHub stats" height="170" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/top-langs.svg" alt="Most used languages" height="170" /> <img src="https://codeforces-readme-stats.vercel.app/api/card?username=aditya_x1x&theme=dark" alt="Codeforces" height="230" /> <img src="https://raw.githubusercontent.com/adityakumar027/adityakumar027/main/assets/leetcode-stats.svg" alt="LeetCode" height="290" />
 </p>
