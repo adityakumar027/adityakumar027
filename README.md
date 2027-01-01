@@ -86,9 +86,9 @@
 
  
 
-[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-145-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![PRs Opened](https://img.shields.io/badge/PRs%20Opened-146-0052D4?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Drafts](https://img.shields.io/badge/Drafts-2-999999?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
-[![In Review](https://img.shields.io/badge/In%20Review-57-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
+[![In Review](https://img.shields.io/badge/In%20Review-59-00C6FF?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Approved](https://img.shields.io/badge/Approved-4-2ea44f?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 [![Merged](https://img.shields.io/badge/Merged-54-6f42c1?style=for-the-badge)](https://github.com/adityakumar027/open-source-contributions)
 
